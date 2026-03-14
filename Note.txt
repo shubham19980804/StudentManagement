@@ -1,0 +1,21 @@
+This projet has only student add delete and update module and working fine
+
+@@front end 
+Go to path_project\student-management-system-frontend-main path
+eecute npm install to install raect module
+execute npm run dev to run front end proect
+access app http://localhost:5173/
+
+----------------------------------------------
+
+## Back End
+
+>> Open in eclipse as porject
+>> maven build
+
+>> it is runing on h2 , uou can set up mysql db also if want to
+>> access h2 consol with http://localhost:8080/h2-console
+>>Keep values as it is just cop jdbc string from console when applications stared paste it here click on connect. leave pass empty
+
+
+>> 
